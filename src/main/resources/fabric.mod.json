@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "write-a-minecraft-paper-1-moz2nl22",
+  "version": "${version}",
+  "name": "Write a Minecraft Paper 1 - XRay Toggle",
+  "description": "Client-side Fabric mod for 1.21.11 that toggles a simple per-client 'X-ray' mode when asterisk (*) is pressed, hiding common blocks and adding glowing to nearby ores, then restores normal view on toggle off.",
+  "authors": [
+    "Elio"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/write-a-minecraft-paper-1-moz2nl22/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.modforge.writeaminecraftpaper1.WriteAMinecraftPaper1Mod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
